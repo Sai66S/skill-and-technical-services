@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="c7PDmV1Z5z_Cc1STK9hwwhnuu1NMJfHcJ7he1HJoeJY" />
+
+<!-- SEO -->
+<title>Skill & Technical Services | Electrical Contractors</title>
+<meta name="description" content="Govt Approved A Grade Electrical Contractors. Electrical Licensing, TGSPDCL & CEIG Approvals, Industrial Electrical Works and Maintenance Services.">
+<meta name="keywords" content="Electrical Contractor, TGSPDCL approvals, CEIG approvals, Electrical Licensing">
+<link rel="icon" href="logo.png" type="image/png">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+
+body{
+  background:url('background.jpg') no-repeat center/cover fixed;
+  scroll-behavior:smooth;
+  color:#111;
+}
+
+/* HEADER */
+header{
+  position:fixed;top:0;width:100%;z-index:1000;
+  background:rgba(255,255,255,.95);
+  display:flex;justify-content:space-between;align-items:center;
+  padding:12px 30px;
+  box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+
+/* LOGO + COMPANY NAME (VISITING CARD STYLE) */
+.branding{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.branding img{
+  height:50px;
+}
+
+.brand-text{
+  display:flex;
+  flex-direction:column;
+  line-height:1.1;
+}
+
+.brand-text span:first-child{
+  font-weight:600;
+  font-size:18px;
+}
+
+.brand-text span:last-child{
+  font-size:13px;
+  color:#555;
+}
+
+/* MENU */
+.menu{display:flex;gap:25px;list-style:none;align-items:center}
+.menu a{text-decoration:none;color:#111;font-weight:500;padding:6px 10px;border-radius:6px;transition:.3s}
+.menu a:hover{background:#111;color:#fff;transform:scale(1.08)}
+
+/* PREMIUM DROPDOWN */
+.dropdown{position:relative}
+.dropdown-content{
+  position:absolute;top:100%;left:0;margin-top:8px;
+  background:#fff;border-radius:10px;
+  box-shadow:0 10px 25px rgba(0,0,0,.25);
+  min-width:260px;
+  opacity:0;visibility:hidden;
+  transform:translateY(10px);
+  transition:.3s ease;
+}
+.dropdown.open .dropdown-content{
+  opacity:1;visibility:visible;transform:translateY(0);
+}
+.dropdown-content a{display:block;padding:12px 15px}
+.dropdown-content a:hover{background:#111;color:#fff}
+
+/* SECTIONS */
+section{
+  max-width:1100px;margin:40px auto;
+  padding:110px 25px 60px;
+  background:rgba(255,255,255,.9);
+  border-radius:14px;
+  box-shadow:0 8px 25px rgba(0,0,0,.15);
+}
+
+.hero{text-align:center}
+
+/* COMPANY NAME ANIMATION */
+.company-name{
+  font-size:30px;
+  font-weight:600;
+  opacity:0;
+  transform:translateY(25px);
+  animation:revealName 1.2s ease forwards;
+}
+
+@keyframes revealName{
+  to{opacity:1;transform:translateY(0)}
+}
+
+.hero h1{font-size:32px;margin-top:10px}
+.hero img{max-width:360px;width:100%;margin-top:20px;border-radius:10px}
+
+.service-item{padding:12px 15px;margin:10px 0;border-left:4px solid #111;transition:.25s}
+.service-item:hover{background:#111;color:#fff;transform:scale(1.03)}
+
+.contact-box{background:#111;color:#fff;text-align:center;padding:25px;border-radius:10px}
+
+.map-container iframe{width:100%;height:350px;border:0;border-radius:12px;margin-top:20px}
+
+/* MOBILE CALL BAR */
+.mobile-call{
+  position:fixed;bottom:0;left:0;width:100%;
+  background:#111;color:#fff;text-align:center;
+  padding:12px;font-weight:600;
+  display:none;z-index:2000;
+}
+.mobile-call a{color:#fff;text-decoration:none}
+
+.float-btn{
+  position:fixed;right:20px;width:55px;height:55px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:22px;text-decoration:none;
+  box-shadow:0 4px 12px rgba(0,0,0,.3);
+}
+.whatsapp{bottom:90px;background:#25D366}
+.call{bottom:20px;background:#007bff}
+
+footer{text-align:center;padding:20px;background:#111;color:#fff;margin-top:30px}
+
+@media(max-width:768px){
+  .menu{flex-wrap:wrap;gap:12px;justify-content:center}
+  section{margin:20px 10px;padding-top:90px}
+  .mobile-call{display:block}
+  .company-name{font-size:24px}
+  .hero h1{font-size:24px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="branding">
+    <img src="logo.png" alt="Logo">
+    <div class="brand-text">
+      <span>Skill & Technical Services</span>
+      <span>Consultants • Engineers • Contractors</span>
+    </div>
+  </div>
+
+  <ul class="menu">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li class="dropdown" id="serviceDropdown">
+      <a href="#" onclick="toggleDropdown(event)">Services ▾</a>
+      <div class="dropdown-content">
+        <a href="#licensing">Electrical Licensing</a>
+        <a href="#ceig">TG CEIG Approvals</a>
+        <a href="#tgspdcl">TGSPDCL Works</a>
+        <a href="#industrial">Industrial Services</a>
+      </div>
+    </li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</header>
+
+<section id="home" class="hero">
+<div class="company-name">SKILL & TECHNICAL SERVICES</div>
+<h1>Consultants, Engineers & Contractors</h1>
+<p>Govt. Approved 'A' Grade Electrical Contractors (Up to 33KV)</p>
+<img src="services.jpg" alt="Electrical Services" loading="lazy">
+</section>
+
+<section id="about">
+<h2>About Company</h2>
+<p>Professional electrical consultancy, licensing documentation, approvals, inspections, erection works and industrial electrical solutions focused on safety and quality.</p>
+</section>
+
+<section id="licensing"><h2>Electrical Licensing</h2>
+<div class="service-item">➤ A & B Grade Contract License</div>
+<div class="service-item">➤ Wireman Permit</div>
+<div class="service-item">➤ Supervisor Permit</div>
+<div class="service-item">➤ License Renewals</div>
+</section>
+
+<section id="ceig"><h2>TG CEIG Approvals</h2>
+<div class="service-item">➤ Installation Approvals up to 11KV</div>
+<div class="service-item">➤ Inspection Documentation</div>
+<div class="service-item">➤ Transformer BDV Testing</div>
+</section>
+
+<section id="tgspdcl"><h2>TGSPDCL Works</h2>
+<div class="service-item">➤ New Meter Applications</div>
+<div class="service-item">➤ Meter & Pole Shifting</div>
+<div class="service-item">➤ Transformer Applications</div>
+</section>
+
+<section id="industrial">
+<h2>Commercial & Industrial Electrical Services</h2>
+
+<div class="service-item">➤ Yearly Electrical Equipment Audit & Testing Reports</div>
+<div class="service-item">➤ High‑Tension (11KV) Equipment Shifting Works Approval</div>
+<div class="service-item">➤ CEIG Approvals for New Electrical Erection Works</div>
+<div class="service-item">➤ Transformer Oil (BDV) Filtration Works</div>
+<div class="service-item">➤ Relay & Breaker Testing Certification</div>
+<div class="service-item">➤ Electrical Contract Licensing Support</div>
+<div class="service-item">➤ Site Visiting & Planning Preparation</div>
+<div class="service-item">➤ Electrical Load Calculation Drawing Preparation</div>
+<div class="service-item">➤ Load Upgradation & Degradation Applications</div>
+<div class="service-item">➤ Monthly Maintenance Contracts</div>
+<div class="service-item">➤ HT & LT Electrical Erection Works</div>
+<div class="service-item">➤ Government & Private Sector Electrical Works</div>
+
+</section>
+
+<section id="map">
+<h2>Our Location</h2>
+<div class="map-container">
+<iframe loading="lazy" src="https://maps.google.com/maps?q=hyderabad&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact & Enquiry</h2>
+<div class="contact-box">
+<p>📞 9949743541 | 9032117166</p>
+<p>📧 skilltechnical.services@gmail.com</p>
+</div>
+
+<form action="https://formspree.io/f/yourformid" method="POST" style="margin-top:20px">
+<input type="text" name="name" placeholder="Your Name" required style="width:100%;padding:10px;margin:8px 0">
+<input type="email" name="email" placeholder="Your Email" required style="width:100%;padding:10px;margin:8px 0">
+<textarea name="message" placeholder="Your Requirement" required style="width:100%;padding:10px;margin:8px 0"></textarea>
+<button type="submit" style="padding:12px 20px;background:#111;color:#fff;border:none">Send Enquiry</button>
+</form>
+</section>
+
+<footer>
+© 2026 Skill & Technical Services | Experience • Communications • Quality of Work
+</footer>
+
+<div class="mobile-call">
+<a href="tel:9949743541">📞 Call Now - 9949743541</a>
+</div>
+
+<a href="https://wa.me/919949743541" class="float-btn whatsapp">💬</a>
+<a href="tel:9949743541" class="float-btn call">📞</a>
+
+<script>
+function toggleDropdown(e){
+  e.preventDefault();
+  document.getElementById('serviceDropdown').classList.toggle('open');
+}
+
+window.onclick=function(e){
+ if(!e.target.closest('.dropdown')){
+  document.getElementById('serviceDropdown').classList.remove('open');
+ }
+}
+</script>
+
+</body>
+</html>
